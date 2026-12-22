@@ -1,0 +1,9 @@
+/target
+# Never in the repository: Google client credentials, tokens, saved emails for tests, private notes.
+google-client.json
+client_secret_*.json
+*.token
+/test-mail/
+/private/
+*.eml
+*.mbox
